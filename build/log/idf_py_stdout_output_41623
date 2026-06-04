@@ -1,0 +1,160 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40048c26
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3820,len:0x1918
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xe5c
+load:0x403cc700,len:0x3028
+entry 0x403c993c
+[0;32mI (26) boot: ESP-IDF v5.2.2 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jun  4 2026 10:42:56[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (39) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (48) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=13ce0h ( 81120) map[0m
+[0;32mI (117) esp_image: segment 1: paddr=00023d08 vaddr=3fc98500 size=02eb0h ( 11952) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=00026bc0 vaddr=40374000 size=09458h ( 37976) load[0m
+[0;32mI (130) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=2e8e4h (190692) map[0m
+[0;32mI (160) esp_image: segment 4: paddr=0005e90c vaddr=4037d458 size=0afb4h ( 44980) load[0m
+[0;32mI (177) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (177) boot: Disabling RNG early entropy source...[0m
+[0;32mI (188) cpu_start: Multicore app[0m
+[0;32mI (189) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (189) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (192) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (198) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (203) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (208) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (213) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (219) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (225) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (230) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (236) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (242) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (247) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (252) esp_psram: Speed: 80MHz[0m
+[0;32mI (662) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (671) cpu_start: Pro cpu start user code[0m
+[0;32mI (671) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (671) cpu_start: Application information:[0m
+[0;32mI (674) cpu_start: Project name:     jet_round_display[0m
+[0;32mI (680) cpu_start: App version:      1[0m
+[0;32mI (684) cpu_start: Compile time:     Jun  4 2026 10:42:35[0m
+[0;32mI (690) cpu_start: ELF file SHA256:  bec429503...[0m
+[0;32mI (696) cpu_start: ESP-IDF:          v5.2.2[0m
+[0;32mI (700) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (705) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (710) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (715) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (722) heap_init: At 3FCA01E0 len 00049530 (293 KiB): RAM[0m
+[0;32mI (728) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (734) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (740) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (747) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (754) spi_flash: detected chip: gd[0m
+[0;32mI (758) spi_flash: flash io: qio[0m
+[0;33mW (762) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (773) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (780) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (787) main_task: Started on CPU0[0m
+[0;32mI (791) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (800) main_task: Calling app_main()[0m
+[0;32mI (804) outrun: === SYNTHWAVE OUTRUN ===[0m
+[0;32mI (809) outrun: Touch left/right to steer![0m
+[0;32mI (814) outrun: Initializing display...[0m
+[0;32mI (818) gpio: GPIO[43]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (828) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (837) gc9a01: LCD panel create success, version: 2.0.4[0m
+[0;32mI (964) outrun: Display initialized[0m
+[0;32mI (1026) gpio: GPIO[44]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (1027) touch: CHSC6X touch input initialized[0m
+[0;32mI (1039) outrun: Starting game loop...[0m
+[0;32mI (3095) outrun: FPS: 28.3 | Score: 20[0m
+[0;32mI (5094) outrun: FPS: 27.0 | Score: 40[0m
+[0;32mI (7096) outrun: FPS: 27.5 | Score: 60[0m
+[0;32mI (9095) outrun: FPS: 27.0 | Score: 80[0m
+[0;32mI (11104) outrun: FPS: 28.9 | Score: 100[0m
+[0;32mI (13119) outrun: FPS: 28.8 | Score: 120[0m
+[0;32mI (15117) outrun: FPS: 28.9 | Score: 140[0m
+[0;32mI (17130) outrun: FPS: 31.3 | Score: 161[0m
+[0;32mI (19163) outrun: FPS: 31.5 | Score: 181[0m
+[0;32mI (21174) outrun: FPS: 30.7 | Score: 201[0m
+[0;32mI (23192) outrun: FPS: 34.7 | Score: 221[0m
+[0;32mI (25204) outrun: FPS: 31.9 | Score: 241[0m
+[0;32mI (27225) outrun: FPS: 28.7 | Score: 262[0m
+[0;32mI (29252) outrun: FPS: 28.6 | Score: 282[0m
+[0;32mI (31265) outrun: FPS: 26.8 | Score: 302[0m
+[0;32mI (33297) outrun: FPS: 27.1 | Score: 322[0m
+[0;32mI (35302) outrun: FPS: 26.0 | Score: 342[0m
+[0;32mI (37313) outrun: FPS: 25.7 | Score: 362[0m
+[0;32mI (39327) outrun: FPS: 31.3 | Score: 383[0m
+[0;32mI (41355) outrun: FPS: 28.6 | Score: 403[0m
+[0;32mI (43388) outrun: FPS: 28.6 | Score: 423[0m
+[0;32mI (45392) outrun: FPS: 26.0 | Score: 443[0m
+[0;32mI (47415) outrun: FPS: 26.2 | Score: 463[0m
+[0;32mI (49438) outrun: FPS: 26.7 | Score: 479[0m
+[0;32mI (51473) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (53508) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (55543) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (57578) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (59613) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (61648) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (63683) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (65718) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (67753) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (69788) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (71823) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (73858) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (75893) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (77928) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (79963) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (81998) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (84033) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (86068) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (88103) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (90138) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (92173) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (94208) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (96243) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (98278) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (100313) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (102348) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (104383) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (106418) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (108453) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (110488) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (112523) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (114558) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (116593) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (118628) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (120663) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (122698) outrun: FPS: 27.0 | Score: 479[0m
+[0;32mI (124731) outrun: FPS: 27.1 | Score: 12[0m
+[0;32mI (126764) outrun: FPS: 26.1 | Score: 32[0m
+[0;32mI (128798) outrun: FPS: 25.5 | Score: 53[0m
+[0;32mI (130817) outrun: FPS: 26.2 | Score: 73[0m
+[0;32mI (132822) outrun: FPS: 29.9 | Score: 93[0m
+[0;32mI (134825) outrun: FPS: 29.0 | Score: 113[0m
+[0;32mI (136824) outrun: FPS: 28.5 | Score: 133[0m
+[0;32mI (138837) outrun: FPS: 37.7 | Score: 153[0m
+[0;32mI (140845) outrun: FPS: 37.5 | Score: 173[0m
+[0;32mI (142856) outrun: FPS: 31.3 | Score: 194[0m
+[0;32mI (144877) outrun: FPS: 28.3 | Score: 214[0m
+[0;32mI (146902) outrun: FPS: 26.7 | Score: 234[0m
+[0;32mI (148923) outrun: FPS: 25.8 | Score: 254[0m
+[0;32mI (150934) outrun: FPS: 26.4 | Score: 274[0m
+[0;32mI (152971) outrun: FPS: 24.0 | Score: 279[0m
+[0;32mI (154987) outrun: FPS: 23.8 | Score: 279[0m

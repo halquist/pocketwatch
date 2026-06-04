@@ -1,0 +1,95 @@
+[0;33m--- esp-idf-monitor 1.9.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40048836: [0;33muart_tx_one_char_uart[0m[0m in [0;32mROM[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400335c0: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008cf2: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m51[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40054a02: [0;33m__subdf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008ce2: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m50[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[1;31m--- Error: device reports readiness to read but returned no data (device disconnected or multiple access on port?)[0m
+[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400335c0: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008d04: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4003366e: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008d04: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400549c5: [0;33m__subdf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008cc6: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m49[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400549d1: [0;33m__subdf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008ce2: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m50[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400335fc: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008d04: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40033643: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008cb6: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m49[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x40033629: [0;33m__muldf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008d04: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m52[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x42008ca6: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m41[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4200ebae: [0;33mtask_wdt_timeout_handling[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m441[0m
+[0m--- (inlined by) [0;33mtask_wdt_isr[0m[0m at [0;32m/home/jon/esp/esp-idf/components/esp_system/task_wdt/task_wdt.c[0m[0m:[1;31m515[0m
+[0m--- 0x4037756d: [0;33m_xt_lowint1[0m[0m at [0;32m/home/jon/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x400549f7: [0;33m__subdf3[0m[0m in [0;32mROM[0m
+[0m--- 0x42008cc6: [0;33mFractal::Mandelbrot::calculateIterations(double, double) const[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m49[0m
+[0m--- (inlined by) [0;33mFractal::Mandelbrot::render()[0m[0m at [0;32m/home/jon/esp32_testing/main/fractal/mandelbrot.cpp[0m[0m:[1;31m105[0m
+[0m--- 0x4200898b: [0;33mapp_main[0m[0m at [0;32m/home/jon/esp32_testing/main/main.cpp[0m[0m:[1;31m170[0m
+[0m--- 0x42024a6b: [0;33mmain_task[0m[0m at [0;32m/home/jon/esp/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0m

@@ -1,0 +1,204 @@
+l_psram: density      ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2b (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40048836
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3820,len:0x1918
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xe5c
+load:0x403cc700,len:0x3028
+entry 0x403c993c
+[0;32mI (26) boot: ESP-IDF v5.2.2 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jun  4 2026 10:42:56[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (39) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : QIO[0m
+[0;32mI (48) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=12008h ( 73736) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=00022030 vaddr=3fc94d00 size=02e80h ( 11904) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00024eb8 vaddr=40374000 size=0b160h ( 45408) load[0m
+[0;32mI (130) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=25694h (153236) map[0m
+[0;32mI (154) esp_image: segment 4: paddr=000556bc vaddr=4037f160 size=05b58h ( 23384) load[0m
+[0;32mI (166) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (166) boot: Disabling RNG early entropy source...[0m
+[0;32mI (177) cpu_start: Multicore app[0m
+[0;32mI (177) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (178) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (181) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (186) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (191) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (197) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (202) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (208) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (213) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (219) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (225) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (231) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (236) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (240) esp_psram: Speed: 80MHz[0m
+[0;32mI (651) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (659) cpu_start: Pro cpu start user code[0m
+[0;32mI (659) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (660) cpu_start: Application information:[0m
+[0;32mI (663) cpu_start: Project name:     jet_round_display[0m
+[0;32mI (668) cpu_start: App version:      1[0m
+[0;32mI (673) cpu_start: Compile time:     Jun  4 2026 10:42:35[0m
+[0;32mI (679) cpu_start: ELF file SHA256:  b1d78a112...[0m
+[0;32mI (684) cpu_start: ESP-IDF:          v5.2.2[0m
+[0;32mI (689) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (694) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (699) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (703) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (711) heap_init: At 3FC98538 len 000511D8 (324 KiB): RAM[0m
+[0;32mI (717) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (723) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (729) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (735) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (743) spi_flash: detected chip: gd[0m
+[0;32mI (747) spi_flash: flash io: qio[0m
+[0;32mI (751) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (758) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (765) main_task: Started on CPU0[0m
+[0;32mI (769) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (778) main_task: Calling app_main()[0m
+[0;32mI (782) mandelbrot: Mandelbrot Fractal Renderer[0m
+[0;32mI (787) mandelbrot: Display: 240x240[0m
+[0;32mI (792) mandelbrot: Initializing display...[0m
+[0;32mI (796) gpio: GPIO[43]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (806) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (815) gc9a01: LCD panel create success, version: 2.0.4[0m
+[0;32mI (942) mandelbrot: Display initialized[0m
+[0;32mI (942) mandelbrot: Rendering initial view: Overview[0m
+[0;32mI (5903) mandelbrot: Location: Overview | Render: 4936 ms | Zoom: 80[0m
+[0;32mI (9903) mandelbrot: Switching to: Spiral Valley[0m
+[0;31mE (14902) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (14902) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (14902) task_wdt: Tasks currently running:[0m
+[0;31mE (14902) task_wdt: CPU 0: main[0m
+[0;31mE (14902) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (14902) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400335C0:0x3FC9D050 0x42008CF2:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (19902) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (19902) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (19902) task_wdt: Tasks currently running:[0m
+[0;31mE (19902) task_wdt: CPU 0: main[0m
+[0;31mE (19902) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (19902) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x40054A02:0x3FC9D060 0x42008CE2:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;32mI (24827) mandelbrot: Location: Spiral Valley | Render: 14900 ms | Zoom: 200[0m
+[0;32mI (5916) mandelbrot: Location: Overview | Render: 4936 ms | Zoom: 80[0m
+[0;32mI (9916) mandelbrot: Switching to: Spiral Valley[0m
+[0;31mE (14915) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (14915) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (14915) task_wdt: Tasks currently running:[0m
+[0;31mE (14915) task_wdt: CPU 0: main[0m
+[0;31mE (14915) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (14915) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400335C0:0x3FC9D050 0x42008D04:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (19915) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (19915) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (19915) task_wdt: Tasks currently running:[0m
+[0;31mE (19915) task_wdt: CPU 0: main[0m
+[0;31mE (19915) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (19915) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x4003366E:0x3FC9D050 0x42008D04:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;32mI (24840) mandelbrot: Location: Spiral Valley | Render: 14900 ms | Zoom: 200[0m
+[0;32mI (28840) mandelbrot: Switching to: Seahorse Valley[0m
+[0;31mE (33839) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (33839) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (33839) task_wdt: Tasks currently running:[0m
+[0;31mE (33839) task_wdt: CPU 0: main[0m
+[0;31mE (33839) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (33839) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400549C5:0x3FC9D060 0x42008CC6:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (38839) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (38839) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (38839) task_wdt: Tasks currently running:[0m
+[0;31mE (38839) task_wdt: CPU 0: main[0m
+[0;31mE (38839) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (38839) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400549D1:0x3FC9D060 0x42008CE2:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (43839) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (43839) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (43839) task_wdt: Tasks currently running:[0m
+[0;31mE (43839) task_wdt: CPU 0: main[0m
+[0;31mE (43839) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (43839) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400335FC:0x3FC9D050 0x42008D04:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;32mI (46794) mandelbrot: Location: Seahorse Valley | Render: 17930 ms | Zoom: 3000[0m
+[0;32mI (50794) mandelbrot: Switching to: Elephant Valley[0m
+[0;32mI (52935) mandelbrot: Location: Elephant Valley | Render: 2117 ms | Zoom: 500[0m
+[0;32mI (56935) mandelbrot: Switching to: Mini Mandelbrot[0m
+[0;31mE (61934) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (61934) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (61934) task_wdt: Tasks currently running:[0m
+[0;31mE (61934) task_wdt: CPU 0: main[0m
+[0;31mE (61934) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (61934) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x40033643:0x3FC9D050 0x42008CB6:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (66934) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (66934) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (66934) task_wdt: Tasks currently running:[0m
+[0;31mE (66934) task_wdt: CPU 0: main[0m
+[0;31mE (66934) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (66934) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x40033629:0x3FC9D050 0x42008D04:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (71934) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (71934) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (71934) task_wdt: Tasks currently running:[0m
+[0;31mE (71934) task_wdt: CPU 0: main[0m
+[0;31mE (71934) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (71934) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x42008CA6:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;31mE (76934) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (76934) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (76934) task_wdt: Tasks currently running:[0m
+[0;31mE (76934) task_wdt: CPU 0: main[0m
+[0;31mE (76934) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (76934) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200EBAE:0x3FC95DA0 0x4037756D:0x3FC95DD0 0x400549F7:0x3FC9D060 0x42008CC6:0x3FC9D070 0x4200898B:0x3FC9D100 0x42024A6B:0x3FC9D270
+
+[0;32mI (77932) mandelbrot: Location: Mini Mandelbrot | Render: 20973 ms | Zoom: 1500[0m
+[0;32mI (81932) mandelbrot: Switching to: Lightning[0m

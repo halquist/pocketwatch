@@ -1,0 +1,45 @@
+dependencies:
+  espressif/cmake_utilities:
+    component_hash: 351350613ceafba240b761b4ea991e0f231ac7a9f59a9ee901f751bddc0bb18f
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.1'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.5.3
+  espressif/esp_lcd_gc9a01:
+    component_hash: e60bc2b5649c7679bd010797a875ae64b2a57cf9cdbd6a2bf7a0ade66913edc0
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.0.4
+  idf:
+    source:
+      type: idf
+    version: 5.2.2
+  jet:
+    component_hash: 9140445d7c67da621dc2e67a839a68cc6fcbda3e7c508a97f8cc6ce9041f5620
+    dependencies:
+    - name: idf
+      version: '>=4.4.0'
+    source:
+      git: https://github.com/CubeCoders/Jet.git
+      path: .
+      type: git
+    version: 310350712061b3e8a1a2187d51c60e9944b6db0a
+direct_dependencies:
+- espressif/esp_lcd_gc9a01
+- jet
+manifest_hash: 61ea57c5e47a5246680a0d02aef1975c2b3e11b449cbb519cac33af2a9f61d22
+target: esp32s3
+version: 2.0.0

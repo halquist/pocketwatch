@@ -1,0 +1,158 @@
+[1/12] Performing build step for 'bootloader'
+[1/1] cd /home/jon/esp32_testing/build/bootloader/esp-idf/esptool_py && /home/jon/.espressif/python_env/idf5.2_py3.10_env/bin/python /home/jon/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/jon/esp32_testing/build/bootloader/bootloader.bin
+Bootloader binary size 0x5800 bytes. 0x2800 bytes (31%) free.
+[2/12] No install step for 'bootloader'
+[3/12] Completed 'bootloader'
+[4/12] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/game/world.cpp.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/game/world.cpp.obj 
+/home/jon/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ -DESP_PLATFORM -DIDF_VER=\"v5.2.2\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/jon/esp32_testing/build/config -I/home/jon/esp32_testing/main -I/home/jon/esp/esp-idf/components/newlib/platform_include -I/home/jon/esp/esp-idf/components/freertos/config/include -I/home/jon/esp/esp-idf/components/freertos/config/include/freertos -I/home/jon/esp/esp-idf/components/freertos/config/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/jon/esp/esp-idf/components/freertos/esp_additions/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc/esp32s3 -I/home/jon/esp/esp-idf/components/esp_hw_support/port/esp32s3/. -I/home/jon/esp/esp-idf/components/heap/include -I/home/jon/esp/esp-idf/components/log/include -I/home/jon/esp/esp-idf/components/soc/include -I/home/jon/esp/esp-idf/components/soc/esp32s3 -I/home/jon/esp/esp-idf/components/soc/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/platform_port/include -I/home/jon/esp/esp-idf/components/hal/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/include -I/home/jon/esp/esp-idf/components/esp_rom/include -I/home/jon/esp/esp-idf/components/esp_rom/include/esp32s3 -I/home/jon/esp/esp-idf/components/esp_rom/esp32s3 -I/home/jon/esp/esp-idf/components/esp_common/include -I/home/jon/esp/esp-idf/components/esp_system/include -I/home/jon/esp/esp-idf/components/esp_system/port/soc -I/home/jon/esp/esp-idf/components/esp_system/port/include/private -I/home/jon/esp/esp-idf/components/xtensa/esp32s3/include -I/home/jon/esp/esp-idf/components/xtensa/include -I/home/jon/esp/esp-idf/components/xtensa/deprecated_include -I/home/jon/esp/esp-idf/components/lwip/include -I/home/jon/esp/esp-idf/components/lwip/include/apps -I/home/jon/esp/esp-idf/components/lwip/include/apps/sntp -I/home/jon/esp/esp-idf/components/lwip/lwip/src/include -I/home/jon/esp/esp-idf/components/lwip/port/include -I/home/jon/esp/esp-idf/components/lwip/port/freertos/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/jon/esp/esp-idf/components/driver/include -I/home/jon/esp/esp-idf/components/driver/deprecated -I/home/jon/esp/esp-idf/components/driver/analog_comparator/include -I/home/jon/esp/esp-idf/components/driver/dac/include -I/home/jon/esp/esp-idf/components/driver/gpio/include -I/home/jon/esp/esp-idf/components/driver/gptimer/include -I/home/jon/esp/esp-idf/components/driver/i2c/include -I/home/jon/esp/esp-idf/components/driver/i2s/include -I/home/jon/esp/esp-idf/components/driver/ledc/include -I/home/jon/esp/esp-idf/components/driver/mcpwm/include -I/home/jon/esp/esp-idf/components/driver/parlio/include -I/home/jon/esp/esp-idf/components/driver/pcnt/include -I/home/jon/esp/esp-idf/components/driver/rmt/include -I/home/jon/esp/esp-idf/components/driver/sdio_slave/include -I/home/jon/esp/esp-idf/components/driver/sdmmc/include -I/home/jon/esp/esp-idf/components/driver/sigma_delta/include -I/home/jon/esp/esp-idf/components/driver/spi/include -I/home/jon/esp/esp-idf/components/driver/temperature_sensor/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/include -I/home/jon/esp/esp-idf/components/driver/twai/include -I/home/jon/esp/esp-idf/components/driver/uart/include -I/home/jon/esp/esp-idf/components/driver/usb_serial_jtag/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/esp32s3/include -I/home/jon/esp/esp-idf/components/esp_pm/include -I/home/jon/esp/esp-idf/components/esp_ringbuf/include -I/home/jon/esp/esp-idf/components/esp_lcd/include -I/home/jon/esp/esp-idf/components/esp_lcd/interface -I/home/jon/esp/esp-idf/components/esp_timer/include -I/home/jon/esp32_testing/managed_components/espressif__esp_lcd_gc9a01/include -I/home/jon/esp32_testing/managed_components/jet/src -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=/home/jon/esp32_testing=. -fmacro-prefix-map=/home/jon/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fno-rtti -DESP_LCD_GC9A01_VER_MAJOR=2 -DESP_LCD_GC9A01_VER_MINOR=0 -DESP_LCD_GC9A01_VER_PATCH=4 -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/game/world.cpp.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/game/world.cpp.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/game/world.cpp.obj -c /home/jon/esp32_testing/main/game/world.cpp
+/home/jon/esp32_testing/main/game/world.cpp: In member function 'void Game::World::createHorizon()':
+/home/jon/esp32_testing/main/game/world.cpp:58:45: error: invalid conversion from 'int' to 'Renderer::Material*' [-fpermissive]
+   58 |     m_sun = Primitives::createSphere(80, 8, 6, &m_sunMat);
+      |                                             ^
+      |                                             |
+      |                                             int
+In file included from /home/jon/esp32_testing/managed_components/jet/src/Jet.hpp:15,
+                 from /home/jon/esp32_testing/main/game/world.hpp:3,
+                 from /home/jon/esp32_testing/main/game/world.cpp:1:
+/home/jon/esp32_testing/managed_components/jet/src/Primitives.hpp:57:66: note:   initializing argument 3 of 'Renderer::Object* Primitives::createSphere(int32_t, int32_t, Renderer::Material*, int32_t, int32_t)'
+   57 | Object* createSphere(int32_t radius, int32_t segments, Material* material, int32_t uScale = 1, int32_t vScale = 1);
+      |                                                        ~~~~~~~~~~^~~~~~~~
+/home/jon/esp32_testing/main/game/world.cpp:58:48: error: invalid conversion from 'Renderer::Material*' to 'int32_t' {aka 'long int'} [-fpermissive]
+   58 |     m_sun = Primitives::createSphere(80, 8, 6, &m_sunMat);
+      |                                                ^~~~~~~~~
+      |                                                |
+      |                                                Renderer::Material*
+/home/jon/esp32_testing/managed_components/jet/src/Primitives.hpp:57:84: note:   initializing argument 4 of 'Renderer::Object* Primitives::createSphere(int32_t, int32_t, Renderer::Material*, int32_t, int32_t)'
+   57 | Object* createSphere(int32_t radius, int32_t segments, Material* material, int32_t uScale = 1, int32_t vScale = 1);
+      |                                                                            ~~~~~~~~^~~~~~~~~~
+[5/12] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj 
+/home/jon/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ -DESP_PLATFORM -DIDF_VER=\"v5.2.2\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/jon/esp32_testing/build/config -I/home/jon/esp32_testing/main -I/home/jon/esp/esp-idf/components/newlib/platform_include -I/home/jon/esp/esp-idf/components/freertos/config/include -I/home/jon/esp/esp-idf/components/freertos/config/include/freertos -I/home/jon/esp/esp-idf/components/freertos/config/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/jon/esp/esp-idf/components/freertos/esp_additions/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc/esp32s3 -I/home/jon/esp/esp-idf/components/esp_hw_support/port/esp32s3/. -I/home/jon/esp/esp-idf/components/heap/include -I/home/jon/esp/esp-idf/components/log/include -I/home/jon/esp/esp-idf/components/soc/include -I/home/jon/esp/esp-idf/components/soc/esp32s3 -I/home/jon/esp/esp-idf/components/soc/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/platform_port/include -I/home/jon/esp/esp-idf/components/hal/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/include -I/home/jon/esp/esp-idf/components/esp_rom/include -I/home/jon/esp/esp-idf/components/esp_rom/include/esp32s3 -I/home/jon/esp/esp-idf/components/esp_rom/esp32s3 -I/home/jon/esp/esp-idf/components/esp_common/include -I/home/jon/esp/esp-idf/components/esp_system/include -I/home/jon/esp/esp-idf/components/esp_system/port/soc -I/home/jon/esp/esp-idf/components/esp_system/port/include/private -I/home/jon/esp/esp-idf/components/xtensa/esp32s3/include -I/home/jon/esp/esp-idf/components/xtensa/include -I/home/jon/esp/esp-idf/components/xtensa/deprecated_include -I/home/jon/esp/esp-idf/components/lwip/include -I/home/jon/esp/esp-idf/components/lwip/include/apps -I/home/jon/esp/esp-idf/components/lwip/include/apps/sntp -I/home/jon/esp/esp-idf/components/lwip/lwip/src/include -I/home/jon/esp/esp-idf/components/lwip/port/include -I/home/jon/esp/esp-idf/components/lwip/port/freertos/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/jon/esp/esp-idf/components/driver/include -I/home/jon/esp/esp-idf/components/driver/deprecated -I/home/jon/esp/esp-idf/components/driver/analog_comparator/include -I/home/jon/esp/esp-idf/components/driver/dac/include -I/home/jon/esp/esp-idf/components/driver/gpio/include -I/home/jon/esp/esp-idf/components/driver/gptimer/include -I/home/jon/esp/esp-idf/components/driver/i2c/include -I/home/jon/esp/esp-idf/components/driver/i2s/include -I/home/jon/esp/esp-idf/components/driver/ledc/include -I/home/jon/esp/esp-idf/components/driver/mcpwm/include -I/home/jon/esp/esp-idf/components/driver/parlio/include -I/home/jon/esp/esp-idf/components/driver/pcnt/include -I/home/jon/esp/esp-idf/components/driver/rmt/include -I/home/jon/esp/esp-idf/components/driver/sdio_slave/include -I/home/jon/esp/esp-idf/components/driver/sdmmc/include -I/home/jon/esp/esp-idf/components/driver/sigma_delta/include -I/home/jon/esp/esp-idf/components/driver/spi/include -I/home/jon/esp/esp-idf/components/driver/temperature_sensor/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/include -I/home/jon/esp/esp-idf/components/driver/twai/include -I/home/jon/esp/esp-idf/components/driver/uart/include -I/home/jon/esp/esp-idf/components/driver/usb_serial_jtag/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/esp32s3/include -I/home/jon/esp/esp-idf/components/esp_pm/include -I/home/jon/esp/esp-idf/components/esp_ringbuf/include -I/home/jon/esp/esp-idf/components/esp_lcd/include -I/home/jon/esp/esp-idf/components/esp_lcd/interface -I/home/jon/esp/esp-idf/components/esp_timer/include -I/home/jon/esp32_testing/managed_components/espressif__esp_lcd_gc9a01/include -I/home/jon/esp32_testing/managed_components/jet/src -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=/home/jon/esp32_testing=. -fmacro-prefix-map=/home/jon/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fno-rtti -DESP_LCD_GC9A01_VER_MAJOR=2 -DESP_LCD_GC9A01_VER_MINOR=0 -DESP_LCD_GC9A01_VER_PATCH=4 -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj -c /home/jon/esp32_testing/main/main.cpp
+/home/jon/esp32_testing/main/main.cpp: In function 'void init_display()':
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::data4_io_num' [-Wmissing-field-initializers]
+   77 |     };
+      |     ^
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::data5_io_num' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::data6_io_num' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::data7_io_num' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::flags' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::isr_cpu_id' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:77:5: warning: missing initializer for member 'spi_bus_config_t::intr_flags' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:99:5: warning: missing initializer for member 'esp_lcd_panel_io_spi_config_t::<unnamed struct>::dc_high_on_cmd' [-Wmissing-field-initializers]
+   99 |     };
+      |     ^
+/home/jon/esp32_testing/main/main.cpp:99:5: warning: missing initializer for member 'esp_lcd_panel_io_spi_config_t::<unnamed struct>::dc_low_on_param' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:107:5: warning: missing initializer for member 'esp_lcd_panel_dev_config_t::data_endian' [-Wmissing-field-initializers]
+  107 |     };
+      |     ^
+/home/jon/esp32_testing/main/main.cpp:107:5: warning: missing initializer for member 'esp_lcd_panel_dev_config_t::flags' [-Wmissing-field-initializers]
+/home/jon/esp32_testing/main/main.cpp:107:5: warning: missing initializer for member 'esp_lcd_panel_dev_config_t::vendor_config' [-Wmissing-field-initializers]
+In file included from /home/jon/esp32_testing/main/main.cpp:12:
+/home/jon/esp32_testing/main/main.cpp: In function 'void app_main()':
+/home/jon/esp32_testing/main/main.cpp:190:64: error: 'class Game::OutrunGame' has no member named 'getScore'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |                                                                ^~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:418:148: note: in definition of macro 'ESP_LOG_LEVEL'
+  418 |         if (level==ESP_LOG_ERROR )          { esp_log_write(ESP_LOG_ERROR,      tag, LOG_FORMAT(E, format), esp_log_timestamp(), tag __VA_OPT__(,) __VA_ARGS__); } \
+      |                                                                                                                                                    ^~~~~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:362:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  362 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format __VA_OPT__(,) __VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:13: note: in expansion of macro 'ESP_LOGI'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |             ^~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:64: error: 'class Game::OutrunGame' has no member named 'getScore'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |                                                                ^~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:419:148: note: in definition of macro 'ESP_LOG_LEVEL'
+  419 |         else if (level==ESP_LOG_WARN )      { esp_log_write(ESP_LOG_WARN,       tag, LOG_FORMAT(W, format), esp_log_timestamp(), tag __VA_OPT__(,) __VA_ARGS__); } \
+      |                                                                                                                                                    ^~~~~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:362:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  362 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format __VA_OPT__(,) __VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:13: note: in expansion of macro 'ESP_LOGI'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |             ^~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:64: error: 'class Game::OutrunGame' has no member named 'getScore'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |                                                                ^~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:420:148: note: in definition of macro 'ESP_LOG_LEVEL'
+  420 |         else if (level==ESP_LOG_DEBUG )     { esp_log_write(ESP_LOG_DEBUG,      tag, LOG_FORMAT(D, format), esp_log_timestamp(), tag __VA_OPT__(,) __VA_ARGS__); } \
+      |                                                                                                                                                    ^~~~~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:362:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  362 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format __VA_OPT__(,) __VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:13: note: in expansion of macro 'ESP_LOGI'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |             ^~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:64: error: 'class Game::OutrunGame' has no member named 'getScore'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |                                                                ^~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:421:148: note: in definition of macro 'ESP_LOG_LEVEL'
+  421 |         else if (level==ESP_LOG_VERBOSE )   { esp_log_write(ESP_LOG_VERBOSE,    tag, LOG_FORMAT(V, format), esp_log_timestamp(), tag __VA_OPT__(,) __VA_ARGS__); } \
+      |                                                                                                                                                    ^~~~~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:362:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  362 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format __VA_OPT__(,) __VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:13: note: in expansion of macro 'ESP_LOGI'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |             ^~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:64: error: 'class Game::OutrunGame' has no member named 'getScore'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |                                                                ^~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:422:148: note: in definition of macro 'ESP_LOG_LEVEL'
+  422 |         else                                { esp_log_write(ESP_LOG_INFO,       tag, LOG_FORMAT(I, format), esp_log_timestamp(), tag __VA_OPT__(,) __VA_ARGS__); } \
+      |                                                                                                                                                    ^~~~~~~~~~~
+/home/jon/esp/esp-idf/components/log/include/esp_log.h:362:38: note: in expansion of macro 'ESP_LOG_LEVEL_LOCAL'
+  362 | #define ESP_LOGI( tag, format, ... ) ESP_LOG_LEVEL_LOCAL(ESP_LOG_INFO,    tag, format __VA_OPT__(,) __VA_ARGS__)
+      |                                      ^~~~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/main.cpp:190:13: note: in expansion of macro 'ESP_LOGI'
+  190 |             ESP_LOGI(TAG, "FPS: %.1f | Score: %.0f", fps, game.getScore());
+      |             ^~~~~~~~
+[6/12] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/game/game.cpp.obj
+FAILED: [code=1] esp-idf/main/CMakeFiles/__idf_main.dir/game/game.cpp.obj 
+/home/jon/.espressif/tools/xtensa-esp-elf/esp-13.2.0_20230928/xtensa-esp-elf/bin/xtensa-esp32s3-elf-g++ -DESP_PLATFORM -DIDF_VER=\"v5.2.2\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I/home/jon/esp32_testing/build/config -I/home/jon/esp32_testing/main -I/home/jon/esp/esp-idf/components/newlib/platform_include -I/home/jon/esp/esp-idf/components/freertos/config/include -I/home/jon/esp/esp-idf/components/freertos/config/include/freertos -I/home/jon/esp/esp-idf/components/freertos/config/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/jon/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/jon/esp/esp-idf/components/freertos/esp_additions/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc -I/home/jon/esp/esp-idf/components/esp_hw_support/include/soc/esp32s3 -I/home/jon/esp/esp-idf/components/esp_hw_support/port/esp32s3/. -I/home/jon/esp/esp-idf/components/heap/include -I/home/jon/esp/esp-idf/components/log/include -I/home/jon/esp/esp-idf/components/soc/include -I/home/jon/esp/esp-idf/components/soc/esp32s3 -I/home/jon/esp/esp-idf/components/soc/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/platform_port/include -I/home/jon/esp/esp-idf/components/hal/esp32s3/include -I/home/jon/esp/esp-idf/components/hal/include -I/home/jon/esp/esp-idf/components/esp_rom/include -I/home/jon/esp/esp-idf/components/esp_rom/include/esp32s3 -I/home/jon/esp/esp-idf/components/esp_rom/esp32s3 -I/home/jon/esp/esp-idf/components/esp_common/include -I/home/jon/esp/esp-idf/components/esp_system/include -I/home/jon/esp/esp-idf/components/esp_system/port/soc -I/home/jon/esp/esp-idf/components/esp_system/port/include/private -I/home/jon/esp/esp-idf/components/xtensa/esp32s3/include -I/home/jon/esp/esp-idf/components/xtensa/include -I/home/jon/esp/esp-idf/components/xtensa/deprecated_include -I/home/jon/esp/esp-idf/components/lwip/include -I/home/jon/esp/esp-idf/components/lwip/include/apps -I/home/jon/esp/esp-idf/components/lwip/include/apps/sntp -I/home/jon/esp/esp-idf/components/lwip/lwip/src/include -I/home/jon/esp/esp-idf/components/lwip/port/include -I/home/jon/esp/esp-idf/components/lwip/port/freertos/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/jon/esp/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/jon/esp/esp-idf/components/driver/include -I/home/jon/esp/esp-idf/components/driver/deprecated -I/home/jon/esp/esp-idf/components/driver/analog_comparator/include -I/home/jon/esp/esp-idf/components/driver/dac/include -I/home/jon/esp/esp-idf/components/driver/gpio/include -I/home/jon/esp/esp-idf/components/driver/gptimer/include -I/home/jon/esp/esp-idf/components/driver/i2c/include -I/home/jon/esp/esp-idf/components/driver/i2s/include -I/home/jon/esp/esp-idf/components/driver/ledc/include -I/home/jon/esp/esp-idf/components/driver/mcpwm/include -I/home/jon/esp/esp-idf/components/driver/parlio/include -I/home/jon/esp/esp-idf/components/driver/pcnt/include -I/home/jon/esp/esp-idf/components/driver/rmt/include -I/home/jon/esp/esp-idf/components/driver/sdio_slave/include -I/home/jon/esp/esp-idf/components/driver/sdmmc/include -I/home/jon/esp/esp-idf/components/driver/sigma_delta/include -I/home/jon/esp/esp-idf/components/driver/spi/include -I/home/jon/esp/esp-idf/components/driver/temperature_sensor/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/include -I/home/jon/esp/esp-idf/components/driver/twai/include -I/home/jon/esp/esp-idf/components/driver/uart/include -I/home/jon/esp/esp-idf/components/driver/usb_serial_jtag/include -I/home/jon/esp/esp-idf/components/driver/touch_sensor/esp32s3/include -I/home/jon/esp/esp-idf/components/esp_pm/include -I/home/jon/esp/esp-idf/components/esp_ringbuf/include -I/home/jon/esp/esp-idf/components/esp_lcd/include -I/home/jon/esp/esp-idf/components/esp_lcd/interface -I/home/jon/esp/esp-idf/components/esp_timer/include -I/home/jon/esp32_testing/managed_components/espressif__esp_lcd_gc9a01/include -I/home/jon/esp32_testing/managed_components/jet/src -mlongcalls  -fno-builtin-memcpy -fno-builtin-memset -fno-builtin-bzero -fno-builtin-stpcpy -fno-builtin-strncpy -fdiagnostics-color=always -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -O2 -fmacro-prefix-map=/home/jon/esp32_testing=. -fmacro-prefix-map=/home/jon/esp/esp-idf=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu++2b -fexceptions -fno-rtti -DESP_LCD_GC9A01_VER_MAJOR=2 -DESP_LCD_GC9A01_VER_MINOR=0 -DESP_LCD_GC9A01_VER_PATCH=4 -MD -MT esp-idf/main/CMakeFiles/__idf_main.dir/game/game.cpp.obj -MF esp-idf/main/CMakeFiles/__idf_main.dir/game/game.cpp.obj.d -o esp-idf/main/CMakeFiles/__idf_main.dir/game/game.cpp.obj -c /home/jon/esp32_testing/main/game/game.cpp
+/home/jon/esp32_testing/main/game/game.cpp: In member function 'bool Game::OutrunGame::init()':
+/home/jon/esp32_testing/main/game/game.cpp:29:35: error: no matching function for call to 'Renderer::Scene::Scene()'
+   29 |     m_scene = new Renderer::Scene();
+      |                                   ^
+In file included from /home/jon/esp32_testing/managed_components/jet/src/Jet.hpp:12,
+                 from /home/jon/esp32_testing/main/game/game.hpp:3,
+                 from /home/jon/esp32_testing/main/game/game.cpp:1:
+/home/jon/esp32_testing/managed_components/jet/src/Scene.hpp:28:5: note: candidate: 'Renderer::Scene::Scene(uint16_t*, uint16_t*, int, int)'
+   28 |     Scene(uint16_t* framebuffer, uint16_t* zBuffer, int screenWidth, int screenHeight);
+      |     ^~~~~
+/home/jon/esp32_testing/managed_components/jet/src/Scene.hpp:28:5: note:   candidate expects 4 arguments, 0 provided
+/home/jon/esp32_testing/managed_components/jet/src/Scene.hpp:21:7: note: candidate: 'constexpr Renderer::Scene::Scene(const Renderer::Scene&)'
+   21 | class Scene {
+      |       ^~~~~
+/home/jon/esp32_testing/managed_components/jet/src/Scene.hpp:21:7: note:   candidate expects 1 argument, 0 provided
+/home/jon/esp32_testing/main/game/game.cpp:30:14: error: 'class Renderer::Scene' has no member named 'setBackgroundColor'; did you mean 'setBackcolor'?
+   30 |     m_scene->setBackgroundColor(Colors::BLACK);
+      |              ^~~~~~~~~~~~~~~~~~
+      |              setBackcolor
+/home/jon/esp32_testing/main/game/game.cpp:33:69: error: no matching function for call to 'Renderer::Camera::Camera(uint16_t*&, int&, int&)'
+   33 |     m_camera = new Renderer::Camera(m_framebuffer, m_width, m_height);
+      |                                                                     ^
+In file included from /home/jon/esp32_testing/managed_components/jet/src/Jet.hpp:8:
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:35:5: note: candidate: 'Renderer::Camera::Camera()'
+   35 |     Camera();
+      |     ^~~~~~
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:35:5: note:   candidate expects 0 arguments, 3 provided
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:18:7: note: candidate: 'Renderer::Camera::Camera(const Renderer::Camera&)'
+   18 | class Camera {
+      |       ^~~~~~
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:18:7: note:   candidate expects 1 argument, 3 provided
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:18:7: note: candidate: 'Renderer::Camera::Camera(Renderer::Camera&&)'
+/home/jon/esp32_testing/managed_components/jet/src/Camera.hpp:18:7: note:   candidate expects 1 argument, 3 provided
+/home/jon/esp32_testing/main/game/game.cpp: In member function 'void Game::OutrunGame::setupCamera()':
+/home/jon/esp32_testing/main/game/game.cpp:52:15: error: 'class Renderer::Camera' has no member named 'setClippingPlanes'
+   52 |     m_camera->setClippingPlanes(10, 1500);
+      |               ^~~~~~~~~~~~~~~~~
+/home/jon/esp32_testing/main/game/game.cpp: In member function 'void Game::OutrunGame::render()':
+/home/jon/esp32_testing/main/game/game.cpp:136:15: error: 'render' is not a member of 'Renderer'
+  136 |     Renderer::render(*m_scene, *m_camera);
+      |               ^~~~~~
+[7/12] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/game/player.cpp.obj
+ninja: build stopped: subcommand failed.
