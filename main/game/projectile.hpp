@@ -6,6 +6,8 @@
 
 namespace Game {
 
+class World;
+
 class ProjectileSystem {
 public:
     ProjectileSystem(Renderer::Scene& scene);
@@ -23,15 +25,22 @@ public:
     // Check if any player projectile hits position
     bool checkEnemyHit(float enemyX, float enemyZ, float enemyWidth);
     
+    // Destroy any projectiles that hit active pylons
+    void checkPylonHits(const World& world);
+    
 private:
     struct Projectile {
         Renderer::Object* obj = nullptr;
         float x, z;
+        float prevX, prevZ;
         float vx, vz;
         float life;
         bool active = false;
         bool isPlayerProjectile;
     };
+    
+    void destroyProjectile(Projectile& p);
+    void applyProjectileVisual(Projectile& p, bool isPlayer);
     
     Renderer::Scene& m_scene;
     Renderer::Material m_playerProjMat;
@@ -40,8 +49,11 @@ private:
     static constexpr int MAX_PROJECTILES = 20;
     std::array<Projectile, MAX_PROJECTILES> m_projectiles;
     
-    static constexpr float PROJECTILE_SPEED = 400.0f;
-    static constexpr float PROJECTILE_LIFE = 2.0f;
+    // Must reach horizon spawns (~1300); 400*2s=800 was too short
+    static constexpr float PROJECTILE_SPEED = 650.0f;
+    static constexpr float PROJECTILE_LIFE = 3.0f;
+    static constexpr float PLAYER_MUZZLE_OFFSET = 20.0f;
+    static constexpr float ENEMY_HIT_RADIUS = 50.0f;
 };
 
 } // namespace Game

@@ -47,7 +47,7 @@ bool OutrunGame::init() {
     m_particles = new ParticleSystem(*m_scene);
     m_projectiles = new ProjectileSystem(*m_scene);
     m_enemy = new Enemy(*m_scene, *m_projectiles);
-    m_enemy->reset(m_player->getX(), m_player->getZ());
+    m_enemy->reset(m_player->getX(), m_player->getZ(), m_player->getAngle());
     
     updateCamera();
     
@@ -99,12 +99,7 @@ void OutrunGame::handlePlayerFire(const TouchInput& touch) {
     
     if (!touch.touched) return;
     
-    // Center strip (full height) — left/right edges steer in player.cpp
-    int centerX = m_width / 2;
-    constexpr int FIRE_ZONE_HALF_WIDTH = 50;
-    
-    if (touch.x > centerX - FIRE_ZONE_HALF_WIDTH &&
-        touch.x < centerX + FIRE_ZONE_HALF_WIDTH) {
+    if (TouchZones::isFire(touch.x, m_width)) {
         m_projectiles->firePlayerProjectile(
             m_player->getX(),
             m_player->getZ(),
@@ -138,17 +133,20 @@ void OutrunGame::update(float deltaTime) {
                        m_player->getAngle());
         
         // Update enemy
-        m_enemy->update(deltaTime, m_player->getX(), m_player->getZ());
+        m_enemy->update(deltaTime, m_player->getX(), m_player->getZ(), m_player->getAngle());
         
         // Respawn enemy if dead
         if (!m_enemy->isAlive()) {
             m_score += 50;  // Bonus for killing enemy
             m_particles->spawnDeathEffect(m_enemy->getX(), m_enemy->getZ());
-            m_enemy->respawn(m_player->getX(), m_player->getZ());
+            m_enemy->respawn(m_player->getX(), m_player->getZ(), m_player->getAngle());
         }
         
         // Update camera
         updateCamera();
+        
+        // Destroy projectiles that hit pylons
+        m_projectiles->checkPylonHits(*m_world);
         
         // Check for collectibles
         float collectX, collectZ;
@@ -159,6 +157,20 @@ void OutrunGame::update(float deltaTime) {
         if (points > 0) {
             m_score += points;
             m_particles->spawnCollectEffect(collectX, collectZ);
+        }
+        
+        // Green cross health pickups
+        float healthX, healthZ;
+        int healed = m_world->checkHealthPickups(m_player->getX(),
+                                                 m_player->getZ(),
+                                                 m_player->getWidth(),
+                                                 &healthX, &healthZ);
+        if (healed > 0) {
+            m_playerHealth += healed;
+            if (m_playerHealth > MAX_HEALTH) {
+                m_playerHealth = MAX_HEALTH;
+            }
+            m_particles->spawnCollectEffect(healthX, healthZ);
         }
         
         // Check player projectile hitting enemy
@@ -202,7 +214,7 @@ void OutrunGame::update(float deltaTime) {
             m_world->reset();
             m_particles->reset();
             m_projectiles->reset();
-            m_enemy->reset(m_player->getX(), m_player->getZ());
+            m_enemy->reset(m_player->getX(), m_player->getZ(), m_player->getAngle());
             m_playerHealth = MAX_HEALTH;
             m_score = 0;
             updateCamera();

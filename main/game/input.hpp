@@ -5,6 +5,29 @@
 
 namespace Game {
 
+// Screen is 240px wide; center strip fires, outer strips steer (with gaps).
+struct TouchZones {
+    static constexpr int FIRE_HALF_WIDTH = 50;
+    static constexpr int STEER_GAP = 8;  // Dead zone between fire and steer
+
+    static int centerX(int screenWidth) { return screenWidth / 2; }
+
+    static bool isFire(int x, int screenWidth) {
+        int c = centerX(screenWidth);
+        return x > c - FIRE_HALF_WIDTH && x < c + FIRE_HALF_WIDTH;
+    }
+
+    static bool isSteerLeft(int x, int screenWidth) {
+        int c = centerX(screenWidth);
+        return x < c - FIRE_HALF_WIDTH - STEER_GAP;
+    }
+
+    static bool isSteerRight(int x, int screenWidth) {
+        int c = centerX(screenWidth);
+        return x > c + FIRE_HALF_WIDTH + STEER_GAP;
+    }
+};
+
 class TouchInput_t {
 public:
     bool init();

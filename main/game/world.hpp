@@ -16,10 +16,15 @@ public:
     // Pylon management (obstacles)
     void spawnPylon(float playerX, float playerZ, float playerAngle);
     bool checkPylonCollision(float playerX, float playerZ, float playerWidth);
+    bool pointHitsActivePylon(float x, float z, float hitRadius) const;
     
     // Collectible management
     void spawnCollectible(float playerX, float playerZ, float playerAngle);
     int checkCollectibles(float playerX, float playerZ, float playerWidth, float* outX, float* outZ);
+    
+    // Health pickup (green crosses)
+    void spawnHealthPickup(float playerX, float playerZ, float playerAngle);
+    int checkHealthPickups(float playerX, float playerZ, float playerWidth, float* outX, float* outZ);
     
 private:
     void createGridPool();
@@ -32,6 +37,7 @@ private:
     Renderer::Material m_pylonMat;
     Renderer::Material m_groundMat;
     Renderer::Material m_collectMat;
+    Renderer::Material m_healthMat;
     
     // Dynamic grid - lines are repositioned based on player location
     static constexpr int GRID_SPACING = 150;
@@ -73,6 +79,23 @@ private:
     std::array<Collectible, MAX_COLLECTIBLES> m_collectibles;
     float m_collectTimer = 0;
     float m_collectInterval = 0.8f;
+    
+    // Health pickups
+    static constexpr int MAX_HEALTH_PICKUPS = 4;
+    struct HealthPickup {
+        Renderer::Object* barH = nullptr;
+        Renderer::Object* barV = nullptr;
+        float x = 0;
+        float z = 0;
+        bool active = false;
+    };
+    std::array<HealthPickup, MAX_HEALTH_PICKUPS> m_healthPickups;
+    float m_healthSpawnTimer = 0;
+    float m_healthSpawnInterval = 5.5f;
+    static constexpr int HEAL_AMOUNT = 2;
+    
+    void hideHealthPickup(HealthPickup& pickup);
+    void showHealthPickup(HealthPickup& pickup);
 };
 
 } // namespace Game

@@ -23,11 +23,26 @@ public:
     bool isExploding() const { return m_exploding; }
 
 private:
-    void createJetModel();
+    void createShipModel();
+    void updateShipVisual();
+    void setShipHidden(bool hidden);
+    void transformLocalToWorld(float localX, float localY, float localZ,
+                               float& worldX, float& worldY, float& worldZ) const;
+    void placeShipPart(Renderer::Object* obj, float localX, float localY, float localZ);
     
     Renderer::Scene& m_scene;
-    Renderer::Object* m_jet = nullptr;
-    Renderer::Material m_bodyMat;
+    
+    Renderer::Object* m_hull = nullptr;
+    Renderer::Object* m_wingL = nullptr;
+    Renderer::Object* m_wingR = nullptr;
+    Renderer::Object* m_cockpit = nullptr;
+    Renderer::Object* m_finL = nullptr;
+    Renderer::Object* m_finR = nullptr;
+    
+    Renderer::Material m_hullMat;
+    Renderer::Material m_wingMat;
+    Renderer::Material m_cockpitMat;
+    Renderer::Material m_finMat;
     
     // World position
     float m_worldX = 0;
@@ -40,6 +55,9 @@ private:
     
     bool m_exploding = false;
     float m_explodeTimer = 0;
+    
+    static constexpr int SHIP_PITCH = -10;
+    static constexpr int SHIP_ALTITUDE = -20;
 };
 
 } // namespace Game
